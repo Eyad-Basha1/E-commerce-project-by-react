@@ -1,0 +1,44 @@
+/* Global styles for the app (simple, minimal) */
+:root{
+  --bg:#f7f7fb;
+  --card:#ffffff;
+  --muted:#6c757d;
+  --accent:#0d6efd;
+}
+
+html,body,#root{
+  height:100%;
+  margin:0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background:var(--bg);
+  color:#222;
+}
+
+.container{max-width:1100px;margin:0 auto;padding:0 16px}
+
+/* Product grid */
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;padding:16px}
+.product-card{background:var(--card);border-radius:8px;box-shadow:0 1px 4px rgba(16,24,40,0.06);overflow:hidden;padding:12px}
+.product-image{width:100%;height:160px;object-fit:contain;background:#fff}
+.product-title{font-size:1rem;margin:8px 0}
+.product-price{font-weight:600;color:var(--accent)}
+.details-btn{display:inline-block;margin-top:8px;padding:6px 10px;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none}
+
+/* Product details */
+.product-details-container{padding:24px}
+.product-details-card{display:flex;gap:24px;background:var(--card);padding:20px;border-radius:8px}
+.product-image-section img{max-width:320px;max-height:320px;object-fit:contain}
+.product-info-section h1{margin:0 0 8px}
+.product-info-section .price{color:var(--accent)}
+
+/* About page */
+.about-page h1{margin-top:0}
+.about-page p{color:var(--muted);line-height:1.5}
+
+/* Utility */
+.text-center{text-align:center}
+.p-3{padding:1rem}
+
+@media (max-width:720px){
+  .product-details-card{flex-direction:column}
+}
