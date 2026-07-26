@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/E-commerce-project-by-react/static/css/main.5a4308fd.css",
-    "main.js": "/E-commerce-project-by-react/static/js/main.4ce3d450.js",
+    "main.js": "/E-commerce-project-by-react/static/js/main.b2da5ec8.js",
     "static/js/453.4ba13fc1.chunk.js": "/E-commerce-project-by-react/static/js/453.4ba13fc1.chunk.js",
     "index.html": "/E-commerce-project-by-react/index.html",
     "main.5a4308fd.css.map": "/E-commerce-project-by-react/static/css/main.5a4308fd.css.map",
-    "main.4ce3d450.js.map": "/E-commerce-project-by-react/static/js/main.4ce3d450.js.map",
+    "main.b2da5ec8.js.map": "/E-commerce-project-by-react/static/js/main.b2da5ec8.js.map",
     "453.4ba13fc1.chunk.js.map": "/E-commerce-project-by-react/static/js/453.4ba13fc1.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.5a4308fd.css",
-    "static/js/main.4ce3d450.js"
+    "static/js/main.b2da5ec8.js"
   ]
 }
