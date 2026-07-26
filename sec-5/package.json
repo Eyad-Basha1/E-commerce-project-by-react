@@ -22,7 +22,7 @@
     "deloy": "gh-pages -d build"
     
   },
-  "homepage": ".",
+  "homepage": "https://Eyad-Basha1.github.io/E-commerce-project-by-react",
   "eslintConfig": {
     "extends": [
       "react-app",
